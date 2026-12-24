@@ -5,6 +5,11 @@
 
 **[↗ 포트폴리오](https://makahiti.github.io/portfolio/)**　·　[기술 블로그](https://makahiti.github.io/blog/)　·　[이메일](mailto:bmlee3661@gmail.com)
 
+**직접 맡은 코드 보기**
+
+- **DDUBI** · [HDFS 원본 재처리](https://github.com/makahiti/ddubi/blob/master/archiver/src/replay.py) · [서버 운영 점검](https://github.com/makahiti/ddubi/blob/master/infra/scripts/daily-brief.py)
+- **MELLY** · [Egress 서버 녹화](https://github.com/makahiti/Melly/blob/master/backend/src/main/java/com/ssafy/backend/recording/egress/RecordingEgressRunner.java) · [녹화 배포·롤백](https://github.com/makahiti/Melly/blob/master/infra/prod/scripts/egress-ops.sh)
+
 ## 대표 프로젝트
 
 <table>
