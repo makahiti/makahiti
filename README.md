@@ -9,6 +9,8 @@
 
 - **DDUBI** · [HDFS 원본 재처리](https://github.com/makahiti/ddubi/blob/master/archiver/src/replay.py) · [서버 운영 점검](https://github.com/makahiti/ddubi/blob/master/infra/scripts/daily-brief.py)
 - **MELLY** · [Egress 서버 녹화](https://github.com/makahiti/Melly/blob/master/backend/src/main/java/com/ssafy/backend/recording/egress/RecordingEgressRunner.java) · [녹화 배포·롤백](https://github.com/makahiti/Melly/blob/master/infra/prod/scripts/egress-ops.sh)
+- **PHONE BOOTH** · [괴물 AI 상태 머신](https://github.com/makahiti/phonebooth/blob/master/Assets/_Project/Scripts/Monster/MonsterBrain.cs) · [순찰 강화학습 에이전트](https://github.com/makahiti/phonebooth/blob/master/Assets/_Project/Scripts/Monster/Learning/MonsterAgent.cs) (코드 열람 권한 필요) · [공개 AI 구현 설명](https://makahiti.github.io/portfolio/projects/phone-booth/)
+- **Flex Log** · [AI 추천과 실제 가입 옵션 연결](https://github.com/j-moo/Flex_Log/blob/00fc74510ab3a80185d14e71f79f5e55917dac20/Backend/finance/recommendation_utils.py#L298-L338) · [Django 추천 이력 모델](https://github.com/j-moo/Flex_Log/blob/00fc74510ab3a80185d14e71f79f5e55917dac20/Backend/finance/models.py#L106-L150)
 
 ## 대표 프로젝트
 
